@@ -68,6 +68,7 @@ Every hash in this README is real and reproducible — see
 | **[`docs/IMPLEMENTATION-GUIDE.md`](docs/IMPLEMENTATION-GUIDE.md)** | Integration guide: publish, consume, or relay the index |
 | **[`NIP.md`](NIP.md)** | Schema summary (repo convention) |
 | **[`docs/ECOSYSTEM-COMPATIBILITY.md`](docs/ECOSYSTEM-COMPATIBILITY.md)** | Cross-repository implementation matrix, v1.3 role/capability boundaries and test gates |
+| **[`docs/ECOSYSTEM-EVENT-BOUNDARIES.md`](docs/ECOSYSTEM-EVENT-BOUNDARIES.md)** | Explicit separation of SIP-01 kind 39697, Orbstr kind 39698, NIP-35 kind 2003 and NIP-89 kinds 31990/31989 |
 | Site `/dashboard` | Live public index stats — observations, documents, indexers, per-software family cards (Crawlstr / indexstr), crawler heartbeats (both), per-relay coverage (reads the app relay list — default: the union of the Crawlstr + indexstr publish pools, the NIP-50 search relays, and a general fallback) |
 | Site `/registry` | Core + extension tag registry and the extension process |
 | Site `/query` | Query reference: NIP-01 filters, NIP-50 operators, NIP-11, NIP-77 |
